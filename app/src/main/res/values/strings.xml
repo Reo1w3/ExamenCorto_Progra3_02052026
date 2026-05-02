@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="tipos_combustible">
+        <item>Regular</item>
+        <item>Super</item>
+        <item>Diesel</item>
+    </string-array>
+</resources>
